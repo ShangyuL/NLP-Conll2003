@@ -173,23 +173,3 @@ NLP-Conll2003/
 
 ---
 
-## 注意事项
-
-- **数据与 GloVe 不入库**（体积大），请运行下载脚本。
-- **模型 checkpoint 不入库**，训练后保存在 `checkpoints/`。
-- CoNLL-2003 实体类型：**PER / ORG / LOC / MISC**（BIO 标注）。
-
----
-
-## 参考文献
-
-1. Ma X., Hovy E. *End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF*. ACL, 2016.
-2. Lample G. et al. *Neural Architectures for Named Entity Recognition*. NAACL, 2016.
-3. Sang E. F. T. K., De Meulder F. *Introduction to the CoNLL-2003 Shared Task*. CoNLL, 2003.
-4. Pennington J. et al. *GloVe: Global Vectors for Word Representation*. EMNLP, 2014.
-
----
-
-## License
-
-本项目仅供学习与研究使用。CoNLL-2003 数据集与 GloVe 词向量请遵循各自原始许可协议。
