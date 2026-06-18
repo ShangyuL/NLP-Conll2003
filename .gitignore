@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Data & embeddings (use scripts/download_*.py)
+data/eng.train
+data/eng.testa
+data/eng.testb
+data/glove*.txt
+data/glove*.zip
+
+# Model checkpoints (train locally)
+checkpoints/**/*.pt
+checkpoints/**/*.pth
+
+# Training logs (large); keep sweep summaries
+logs/**/*.log
+logs/sweep_master*.log
+
+# Reports generated locally
+reports/
+
+# IDE / OS
+.idea/
+.vscode/
+.cursor/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
